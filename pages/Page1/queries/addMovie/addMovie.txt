@@ -1,0 +1,9 @@
+INSERT INTO movies (title, genre, duration, poster, rating, year)
+VALUES (
+    '{{ List2.triggeredItem.title }}',
+    '{{ List2.triggeredItem.genre }}',
+    '{{ List2.triggeredItem.duration }}',
+    '{{ List2.triggeredItem.poster }}',
+    '{{ List2.triggeredItem.rating }}',
+    '{{ List2.triggeredItem.year }}'
+);

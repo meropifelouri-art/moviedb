@@ -106,6 +106,8 @@
   "mobileRightColumn": 24,
   "mobileTopRow": 5,
   "needsErrorInfo": false,
+  "originalBottomRow": 43,
+  "originalTopRow": 4,
   "pageSize": 3,
   "parentColumnSpace": 5.816864013671875,
   "parentId": "zq15ja48rj",
