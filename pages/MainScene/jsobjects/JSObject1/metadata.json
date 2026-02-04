@@ -1,0 +1,16 @@
+{
+  "gitSyncId": "698223fc7566fb58c15234c1_686b7297-9d36-4960-bf7c-d05dc7a73f1f",
+  "id": "MainScene_JSObject1",
+  "unpublishedCollection": {
+    "name": "JSObject1",
+    "pageId": "MainScene",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "index",
+        "value": "0"
+      }
+    ]
+  }
+}
